@@ -1,21 +1,1195 @@
 <!DOCTYPE html>
-<html lang="ca">
+<html lang="ca" class="scroll-smooth">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>La Mirada Interior</title>
-<style>
-  body { margin: 0; min-height: 100vh; display: grid; place-items: center; font-family: Georgia, serif; background: #faf7f2; color: #3a3a3a; text-align: center; }
-  main { padding: 2rem; max-width: 32rem; }
-  h1 { font-weight: normal; margin-bottom: .5rem; }
-  p { line-height: 1.6; }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Mirada Interior · Anna Viñas Salleras | Psicoteràpia Integrativa i Ioga</title>
+  <meta name="description" content="Espai de psicoteràpia integrativa, trauma, vincle, IFS, Brainspotting, mindfulness i ioga per a l'autoconeixement amb Anna Viñas Salleras al Prat de Llobregat i en línia.">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cormorant Garamond i Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            crema: '#FCFBF8',
+            lli: '#F5F1EB',
+            salviaClar: '#E6ECE6',
+            salviaSuau: '#DCE4DC',
+            salviaVora: '#C8D3C8',
+            salvia: '#7C8F7E',
+            salviaFosc: '#687D6B',
+            salviaHover: '#586B5B',
+            terracota: '#C47D63',
+            terracotaFosc: '#A8644B',
+            tinta: '#3B322C',
+            pedra: '#635B55',
+            vora: '#E2DDD5',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FCFBF8;
+      color: #3B322C;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    /* Marc vertical arrodonit per al retrat d'Anna Viñas */
+    .arch-portrait {
+      border-radius: 220px 220px 16px 16px;
+    }
+
+    /* Animació suau d'entrada */
+    .fade-in-up {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    .fade-in-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
 </head>
-<body>
-<main>
-  <h1>La Mirada Interior</h1>
-  <p>Estem preparant aquesta web. Hi tornarem aviat.</p>
-</main>
+<body class="antialiased selection:bg-salvia/20 selection:text-tinta">
+
+  <!-- 1. CAPÇALERA ENGANXOSA (STICKY) -->
+  <header class="sticky top-0 z-50 bg-crema/95 backdrop-blur-md border-b border-vora">
+    <div class="max-w-7xl mx-auto px-5 sm:px-10 py-4 flex items-center justify-between">
+      
+      <!-- Logotip minimalista del bressol + Nom -->
+      <a href="#inici" class="flex items-center gap-3.5 group">
+        <svg class="w-11 h-11 shrink-0 transition-transform duration-500 group-hover:scale-105" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Arc inferior en argila/terracota (#C47D63) -->
+          <path d="M12 34C16 46 23.5 51 32 51C40.5 51 48 46 52 34" stroke="#C47D63" stroke-width="2.4" stroke-linecap="round"/>
+          <!-- Punt central en verd sàlvia (#7C8F7E) -->
+          <circle cx="32" cy="31" r="5" fill="#7C8F7E"/>
+        </svg>
+        <div class="flex flex-col">
+          <span class="font-serif text-2xl sm:text-[28px] font-semibold tracking-tight text-tinta leading-none">
+            La Mirada Interior
+          </span>
+          <span class="text-xs sm:text-[14px] font-normal text-terracota mt-1 tracking-wide">
+            Anna Viñas Salleras
+          </span>
+        </div>
+      </a>
+
+      <!-- Menú Escriptori -->
+      <nav class="hidden lg:flex items-center space-x-6 text-sm font-normal text-tinta">
+        <a href="#et-sents-aixi" class="hover:text-salviaFosc transition-colors">Et sents així?</a>
+        <a href="#sobre-mi" class="hover:text-salviaFosc transition-colors">Sobre mi</a>
+        <a href="#com-tacompanyo" class="hover:text-salviaFosc transition-colors">Com t'acompanyo</a>
+        <a href="#que-esperar" class="hover:text-salviaFosc transition-colors">Què esperar</a>
+        <a href="#testimonis" class="hover:text-salviaFosc transition-colors">Testimonis</a>
+        <a href="#formacio" class="hover:text-salviaFosc transition-colors">Formació</a>
+        <a href="#contacte" class="px-5 py-2.5 rounded-full border border-salviaFosc text-salviaFosc hover:bg-salviaFosc hover:text-crema transition-all">
+          Parlem-ne
+        </a>
+      </nav>
+
+      <!-- Botó Menú Mòbil -->
+      <button id="menu-btn" aria-label="Obrir menú" class="lg:hidden p-2.5 rounded-xl text-tinta hover:bg-lli transition-colors">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Desplegable Mòbil -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-crema border-b border-vora px-6 py-6 space-y-4">
+      <a href="#et-sents-aixi" class="block font-serif text-2xl text-tinta hover:text-salviaFosc mobile-link">Et sents així?</a>
+      <a href="#sobre-mi" class="block font-serif text-2xl text-tinta hover:text-salviaFosc mobile-link">Sobre mi</a>
+      <a href="#com-tacompanyo" class="block font-serif text-2xl text-tinta hover:text-salviaFosc mobile-link">Com t'acompanyo</a>
+      <a href="#que-esperar" class="block font-serif text-2xl text-tinta hover:text-salviaFosc mobile-link">Què esperar</a>
+      <a href="#testimonis" class="block font-serif text-2xl text-tinta hover:text-salviaFosc mobile-link">Testimonis</a>
+      <a href="#formacio" class="block font-serif text-2xl text-tinta hover:text-salviaFosc mobile-link">Formació</a>
+      <a href="#contacte" class="block font-serif text-2xl text-tinta hover:text-salviaFosc mobile-link">Contacte</a>
+      <div class="pt-2">
+        <a href="#contacte" class="block w-full text-center py-3 rounded-full bg-salviaFosc text-crema text-sm mobile-link">
+          Parlem-ne
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 2. PORTADA PARTIDA (SPLIT HERO) -->
+  <section id="inici" class="bg-lli border-b border-vora">
+    <div class="grid grid-cols-1 lg:grid-cols-2 min-h-[84vh]">
+      
+      <!-- Esquerra: Text de benvinguda -->
+      <div class="flex flex-col justify-center px-6 sm:px-12 lg:pl-20 lg:pr-14 py-16 sm:py-24 order-2 lg:order-1 fade-in-up visible">
+        <span class="text-xs sm:text-[13px] uppercase tracking-[0.16em] text-salviaFosc font-medium mb-4">
+          Psicoteràpia i Cos · El Prat de Llobregat
+        </span>
+        
+        <h1 class="font-serif text-4xl sm:text-5xl xl:text-[58px] font-medium text-tinta leading-[1.12] mb-6">
+          Un espai segur per aturar-te, escoltar-te i mirar cap endins.
+        </h1>
+        
+        <p class="text-base sm:text-[17px] text-pedra font-light leading-relaxed max-w-lg mb-9">
+          Sóc l’<strong class="font-medium text-tinta">Anna Viñas Salleras</strong>. T’ofereixo un acompanyament psicoterapèutic integratiu, sostingut des d’una mirada compassiva, respectuosa i sense judici per travessar els teus processos vitals.
+        </p>
+
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+          <a href="#contacte" class="px-8 py-4 rounded-full bg-salviaFosc text-crema text-sm font-normal hover:bg-salviaHover transition-colors text-center shadow-sm">
+            Demana una primera trobada
+          </a>
+          <a href="#com-tacompanyo" class="px-4 py-3 text-tinta text-sm font-normal border-b border-terracota hover:text-salviaFosc transition-colors text-center">
+            Com t’acompanyo
+          </a>
+        </div>
+      </div>
+
+      <!-- Dreta: Fotografia de la consulta càlida sense marcs ni difuminat inferior -->
+      <div class="relative min-h-[420px] sm:min-h-[500px] lg:min-h-full order-1 lg:order-2 overflow-hidden bg-salviaSuau">
+        <img 
+          src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1400&q=85" 
+          alt="Consulta de psicoteràpia càlida i lluminosa amb dues butaques acollidores en tons sorra, crema i sàlvia"
+          onerror="this.onerror=null; this.src='https://placehold.co/1200x1000/E6ECE6/3B322C?text=Consulta+de+Psicoterapia+%C2%B7+La+Mirada+Interior';"
+          class="w-full h-full object-cover object-center block"
+        >
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 3. SECCIÓ EMPÀTICA: "POTSER ET SENTS AIXÍ..." -->
+  <section id="et-sents-aixi" class="py-20 sm:py-28 px-6 sm:px-12 lg:px-20 bg-crema border-b border-vora">
+    <div class="max-w-6xl mx-auto">
+      
+      <div class="max-w-3xl mx-auto text-center mb-14 sm:mb-16 fade-in-up">
+        <span class="text-xs uppercase tracking-[0.16em] text-terracota font-medium block mb-3">
+          Quan alguna cosa demana ser escoltada
+        </span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-medium text-tinta leading-tight mb-5">
+          Potser et sents així…
+        </h2>
+        <p class="text-pedra font-light text-base sm:text-[17px] leading-relaxed">
+          De vegades no hi ha un únic motiu concret, sinó una sensació interna que alguna cosa pesa o demana atenció. Aquests són alguns dels moments en què la teràpia pot esdevenir un refugi:
+        </p>
+      </div>
+
+      <!-- Graella de 6 situacions reconeixibles -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7 mb-14 sm:mb-16">
+        
+        <div class="bg-lli/80 border border-vora rounded-2xl p-7 sm:p-8 flex flex-col gap-3.5 hover:border-salviaVora transition-colors fade-in-up">
+          <div class="w-9 h-9 rounded-full bg-salviaClar text-salviaFosc flex items-center justify-center shrink-0">
+            <i data-lucide="cloud" class="w-4 h-4"></i>
+          </div>
+          <h3 class="font-serif text-2xl text-tinta font-medium leading-snug">
+            Un malestar que no saps d’on ve
+          </h3>
+          <p class="text-pedra font-light text-sm sm:text-[15px] leading-relaxed">
+            Sents un nus, tristesa o inquietud constant, encara que des de fora sembli que «tot està bé», i et costa posar paraules al que et passa.
+          </p>
+        </div>
+
+        <div class="bg-lli/80 border border-vora rounded-2xl p-7 sm:p-8 flex flex-col gap-3.5 hover:border-salviaVora transition-colors fade-in-up">
+          <div class="w-9 h-9 rounded-full bg-salviaClar text-salviaFosc flex items-center justify-center shrink-0">
+            <i data-lucide="battery-low" class="w-4 h-4"></i>
+          </div>
+          <h3 class="font-serif text-2xl text-tinta font-medium leading-snug">
+            Viure en pilot automàtic i esgotament
+          </h3>
+          <p class="text-pedra font-light text-sm sm:text-[15px] leading-relaxed">
+            Vas tirant endavant sostenint-ho tot des de l’autoexigència, però notes un cansament emocional profund i la sensació d’haver-te desconnectat de tu.
+          </p>
+        </div>
+
+        <div class="bg-lli/80 border border-vora rounded-2xl p-7 sm:p-8 flex flex-col gap-3.5 hover:border-salviaVora transition-colors fade-in-up">
+          <div class="w-9 h-9 rounded-full bg-salviaClar text-salviaFosc flex items-center justify-center shrink-0">
+            <i data-lucide="repeat" class="w-4 h-4"></i>
+          </div>
+          <h3 class="font-serif text-2xl text-tinta font-medium leading-snug">
+            Patrons que es repeteixen en els vincles
+          </h3>
+          <p class="text-pedra font-light text-sm sm:text-[15px] leading-relaxed">
+            Et trobes vivint situacions similars en les teves relacions, amb por al rebuig, culpa o dificultats per posar límits i expressar el que necessites.
+          </p>
+        </div>
+
+        <div class="bg-lli/80 border border-vora rounded-2xl p-7 sm:p-8 flex flex-col gap-3.5 hover:border-salviaVora transition-colors fade-in-up">
+          <div class="w-9 h-9 rounded-full bg-salviaClar text-salviaFosc flex items-center justify-center shrink-0">
+            <i data-lucide="compass" class="w-4 h-4"></i>
+          </div>
+          <h3 class="font-serif text-2xl text-tinta font-medium leading-snug">
+            Canvis vitals, dols o pèrdua de sentit
+          </h3>
+          <p class="text-pedra font-light text-sm sm:text-[15px] leading-relaxed">
+            Estàs travessant una etapa de transició, una separació, un dol o un moment de crisi en què allò que abans et servia ja no encaixa.
+          </p>
+        </div>
+
+        <div class="bg-lli/80 border border-vora rounded-2xl p-7 sm:p-8 flex flex-col gap-3.5 hover:border-salviaVora transition-colors fade-in-up">
+          <div class="w-9 h-9 rounded-full bg-salviaClar text-salviaFosc flex items-center justify-center shrink-0">
+            <i data-lucide="heart-pulse" class="w-4 h-4"></i>
+          </div>
+          <h3 class="font-serif text-2xl text-tinta font-medium leading-snug">
+            El cos parla abans que la ment
+          </h3>
+          <p class="text-pedra font-light text-sm sm:text-[15px] leading-relaxed">
+            Notes tensions sostingudes, ansietat, insomni o una sensació d’alerta interna que el cap no aconsegueix calmar per si sol.
+          </p>
+        </div>
+
+        <div class="bg-lli/80 border border-vora rounded-2xl p-7 sm:p-8 flex flex-col gap-3.5 hover:border-salviaVora transition-colors fade-in-up">
+          <div class="w-9 h-9 rounded-full bg-salviaClar text-salviaFosc flex items-center justify-center shrink-0">
+            <i data-lucide="sun" class="w-4 h-4"></i>
+          </div>
+          <h3 class="font-serif text-2xl text-tinta font-medium leading-snug">
+            Ganes d’un espai propi i sense judici
+          </h3>
+          <p class="text-pedra font-light text-sm sm:text-[15px] leading-relaxed">
+            Necessites un lloc segur on poder baixar la guàrdia, mirar cap endins amb honestedat i començar a tractar-te amb més amabilitat.
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Invitació càlida i serena a demanar ajuda -->
+      <div class="max-w-3xl mx-auto bg-salviaClar/70 border border-salviaVora rounded-3xl p-8 sm:p-11 text-center space-y-5 fade-in-up">
+        <p class="font-serif italic text-2xl sm:text-3xl text-tinta leading-snug">
+          «No cal tenir-ho tot clar ni esperar a estar al límit per demanar ajuda.»
+        </p>
+        <p class="text-pedra font-light text-base leading-relaxed max-w-xl mx-auto">
+          Si et reconeixes en algun d’aquests moments, podem obrir un espai on acompanyar-ho plegats, al teu ritme i sense pressa.
+        </p>
+        <div class="pt-2">
+          <a href="#contacte" class="inline-flex items-center gap-2.5 px-8 py-4 rounded-full bg-salviaFosc text-crema text-sm font-normal hover:bg-salviaHover transition-colors shadow-sm">
+            <span>Parlem-ne · Demana una primera trobada</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 4. SECCIÓ SOBRE MI -->
+  <section id="sobre-mi" class="py-20 sm:py-28 px-6 sm:px-12 lg:px-20 max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+      
+      <!-- Marc vertical arrodonit per a la fotografia d'Anna Viñas -->
+      <div class="lg:col-span-5 fade-in-up">
+        <div class="relative max-w-sm mx-auto">
+          <div class="absolute inset-0 translate-x-3 translate-y-3 arch-portrait border border-salvia/40 -z-10"></div>
+          
+          <div class="overflow-hidden arch-portrait bg-lli border border-vora shadow-sm aspect-[3/4] relative flex flex-col items-center justify-center">
+            <img 
+              src="img/anna-vinas.jpg" 
+              alt="Anna Viñas Salleras, psicoterapeuta a La Mirada Interior"
+              onerror="this.onerror=null; this.src='https://placehold.co/600x800/E6ECE6/3B322C?text=Anna+Vi%C3%B1as+Salleras%0A%0AEspai+reservat+per+a+la+teva+fotografia';"
+              class="w-full h-full object-cover object-top"
+            >
+          </div>
+          <p class="text-center text-xs text-pedra mt-4 font-light tracking-wide">
+            Anna Viñas Salleras · Psicoteràpia Integrativa i Ioga
+          </p>
+        </div>
+      </div>
+
+      <!-- Text càlid i proper amb menció natural als 10 anys d'experiència prèvia -->
+      <div class="lg:col-span-7 space-y-5 fade-in-up">
+        <span class="text-xs uppercase tracking-[0.16em] text-salviaFosc font-medium block">
+          Sobre mi
+        </span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-medium text-tinta leading-tight">
+          Hola, sóc l’Anna
+        </h2>
+        
+        <div class="space-y-4 text-pedra font-light text-base sm:text-[17px] leading-relaxed">
+          <p>
+            <strong class="font-medium text-tinta">La Mirada Interior</strong> neix de l’evolució natural del meu camí professional —després de <strong class="font-medium text-tinta">10 anys d’experiència</strong> acompanyant persones i mares des dels projectes anteriors <em>El Melic</em> i <em>Créixer</em>— amb el desig de posar al centre el vincle humà, la presència i l’escolta profunda.
+          </p>
+          <p>
+            Entenc la psicoteràpia com un espai segur i lliure de judici on poder ser tal com ets ara mateix, sense haver de demostrar res. Quan ens sentim acollits amb amabilitat i respecte, el cos i la ment troben el seu propi ritme per comprendre i transformar allò que fa mal.
+          </p>
+          <p>
+            Acompanyo processos terapèutics individuals al Prat de Llobregat i en línia, integrant la paraula, l’atenció plena i la saviesa del cos.
+          </p>
+        </div>
+
+        <div class="pt-4">
+          <p class="font-serif italic text-2xl sm:text-3xl text-terracota">
+            Anna Viñas Salleras
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 5. SECCIÓ COM T'ACOMPANYO (FONS VERD SÀLVIA CLAR #E6ECE6) -->
+  <section id="com-tacompanyo" class="py-20 sm:py-28 px-6 sm:px-12 lg:px-20 bg-salviaClar border-t border-b border-salviaVora text-tinta">
+    <div class="max-w-7xl mx-auto">
+      
+      <div class="max-w-3xl mb-16 fade-in-up">
+        <span class="text-xs uppercase tracking-[0.16em] text-salviaFosc font-medium block mb-3">
+          Acompanyament terapèutic integratiu
+        </span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-medium text-tinta leading-tight mb-6">
+          Com t’acompanyo
+        </h2>
+        <p class="text-pedra font-light text-base sm:text-lg leading-relaxed">
+          Cada persona i cada història són úniques. Per això, el meu acompanyament neix de la integració de diferents enfocaments terapèutics que dialoguen entre si, adaptant-se sempre al teu moment vital i a les teves necessitats, des d’un espai segur, amable i sense judici.
+        </p>
+      </div>
+
+      <!-- Targetes en crema suau (#FCFBF8) amb vores delicades -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Pilar 1: Teràpia Gestalt -->
+        <article class="bg-crema border border-salviaVora hover:border-salviaFosc rounded-2xl p-8 sm:p-9 shadow-sm transition-all duration-300 fade-in-up flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-3 mb-5">
+              <span class="w-8 h-8 rounded-full bg-salviaClar text-salviaFosc flex items-center justify-center font-serif text-lg font-medium">01</span>
+              <span class="text-xs uppercase tracking-[0.14em] text-terracota">Mirada Humanista</span>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-medium text-tinta mb-4">
+              Teràpia Gestalt
+            </h3>
+            <p class="text-pedra font-light text-base leading-relaxed">
+              Posem la mirada en l’<em>aquí i l’ara</em>, en com et relaciones amb tu mateix i amb el teu entorn en el moment present. A través de la presència i la presa de consciència, afavorim que puguis reconèixer les teves emocions, expressar-les i viure amb més autenticitat.
+            </p>
+          </div>
+        </article>
+
+        <!-- Pilar 2: Integració del Trauma, Vincle, IFS i Brainspotting -->
+        <article class="bg-crema border border-salviaVora hover:border-salviaFosc rounded-2xl p-8 sm:p-9 shadow-sm transition-all duration-300 fade-in-up flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-3 mb-5">
+              <span class="w-8 h-8 rounded-full bg-salviaClar text-salviaFosc flex items-center justify-center font-serif text-lg font-medium">02</span>
+              <span class="text-xs uppercase tracking-[0.14em] text-terracota">Reparació Profunda</span>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-medium text-tinta mb-4">
+              Integració del trauma, Vincle, IFS i Brainspotting
+            </h3>
+            <p class="text-pedra font-light text-base leading-relaxed">
+              Abordem les ferides emocionals i relacionals englobant la <strong class="font-medium text-tinta">teràpia del vincle</strong>, el model <strong class="font-medium text-tinta">IFS (Sistemes de Família Interna)</strong> i el <strong class="font-medium text-tinta">Brainspotting</strong>. Comprendre i acollir amb respecte les diferents parts i memòries profundes permet processar i sanar el trauma des de la seguretat interna.
+            </p>
+          </div>
+        </article>
+
+        <!-- Pilar 3: Mindfulness, Cos i Mirada Compassiva -->
+        <article class="bg-crema border border-salviaVora hover:border-salviaFosc rounded-2xl p-8 sm:p-9 shadow-sm transition-all duration-300 fade-in-up flex flex-col justify-between">
+          <div>
+            <div class="flex items-center gap-3 mb-5">
+              <span class="w-8 h-8 rounded-full bg-salviaClar text-salviaFosc flex items-center justify-center font-serif text-lg font-medium">03</span>
+              <span class="text-xs uppercase tracking-[0.14em] text-terracota">Presència i Cos</span>
+            </div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-medium text-tinta mb-4">
+              Mindfulness i mirada compassiva
+            </h3>
+            <p class="text-pedra font-light text-base leading-relaxed">
+              Incorporem el <strong class="font-medium text-tinta">mindfulness</strong>, l’<strong class="font-medium text-tinta">atenció al cos</strong> i una <strong class="font-medium text-tinta">mirada compassiva</strong> sense judici per escoltar tant la paraula com les sensacions físiques, regulant el sistema nerviós i acollint la vulnerabilitat amb tendresa.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- NOVA SECCIÓ: QUÈ PUC ESPERAR DE LA TERÀPIA (COM ÉS UNA SESSIÓ + BENEFICIS) -->
+  <section id="que-esperar" class="py-20 sm:py-28 px-6 sm:px-12 lg:px-20 bg-crema border-b border-vora">
+    <div class="max-w-7xl mx-auto">
+      
+      <!-- Capçalera de secció -->
+      <div class="max-w-3xl mb-14 sm:mb-16 fade-in-up">
+        <span class="text-xs uppercase tracking-[0.16em] text-terracota font-medium block mb-3">
+          El procés terapèutic pas a pas
+        </span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-medium text-tinta leading-tight mb-5">
+          Què puc esperar de la teràpia
+        </h2>
+        <p class="text-pedra font-light text-base sm:text-lg leading-relaxed">
+          Iniciar un procés terapèutic pot despertar dubtes o respecte, especialment si és la primera vegada. Cada trobada és un espai confidencial i cuidat, adaptat al teu ritme, on anar posant llum al que estàs vivint.
+        </p>
+      </div>
+
+      <!-- Dues columnes complementàries: 1. Com és una sessió / 2. Beneficis -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+        
+        <!-- COLUMNA 1: COM ÉS UNA SESSIÓ -->
+        <div class="lg:col-span-6 bg-lli/75 border border-vora rounded-3xl p-8 sm:p-11 flex flex-col justify-between space-y-6 fade-in-up">
+          <div class="space-y-5">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-salviaClar text-salviaFosc flex items-center justify-center shrink-0">
+                <i data-lucide="ear" class="w-5 h-5"></i>
+              </div>
+              <span class="text-xs uppercase tracking-[0.14em] text-salviaFosc font-medium">Dins l'espai de consulta</span>
+            </div>
+
+            <h3 class="font-serif text-2xl sm:text-4xl font-medium text-tinta leading-snug">
+              Com és una sessió
+            </h3>
+
+            <p class="text-pedra font-light text-base leading-relaxed">
+              En cada sessió abordem les situacions de patiment o bloqueig des d’un espai segur, càlid i lliure de judici, a través de l’<strong class="font-medium text-tinta">escolta profunda</strong> i una presència atenta al que et passa en el moment present.
+            </p>
+
+            <p class="text-pedra font-light text-base leading-relaxed">
+              Més enllà del relat mental, anem <strong class="font-medium text-tinta">atenent les emocions i les sensacions corporals</strong> que emergeixen quan parles d’allò que et fa mal, perquè el cos guarda una informació valuosa sobre com has après a protegir-te i a relacionar-te.
+            </p>
+
+            <p class="text-pedra font-light text-base leading-relaxed">
+              Quan el procés ho demana, incorporem <strong class="font-medium text-tinta">propostes o exercicis d’exploració</strong> vivencials —com el diàleg amb les diferents parts internes (IFS), la presa de consciència corporal o petites dinàmiques gestàltiques— que t’ajuden a comprendre amb amabilitat les teves <strong class="font-medium text-tinta">dinàmiques internes i els patrons de relació</strong> que es repeteixen.
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-vora/80 flex flex-wrap gap-2.5">
+            <span class="px-3.5 py-1.5 rounded-full bg-crema border border-vora text-xs text-pedra">Escolta profunda</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-crema border border-vora text-xs text-pedra">Emocions i sensacions corporals</span>
+            <span class="px-3.5 py-1.5 rounded-full bg-crema border border-vora text-xs text-pedra">Exercicis d'exploració</span>
+          </div>
+        </div>
+
+        <!-- COLUMNA 2: BENEFICIS DEL PROCÉS TERAPÈUTIC -->
+        <div class="lg:col-span-6 bg-salviaClar/55 border border-salviaVora rounded-3xl p-8 sm:p-11 flex flex-col justify-between space-y-6 fade-in-up">
+          <div class="space-y-5">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-crema text-terracota border border-salviaVora flex items-center justify-center shrink-0">
+                <i data-lucide="sprout" class="w-5 h-5"></i>
+              </div>
+              <span class="text-xs uppercase tracking-[0.14em] text-terracota font-medium">El que es va desplegant</span>
+            </div>
+
+            <h3 class="font-serif text-2xl sm:text-4xl font-medium text-tinta leading-snug">
+              Què et pot aportar aquest procés
+            </h3>
+
+            <p class="text-pedra font-light text-base leading-relaxed">
+              Cada camí és singular i respecta els seus propis temps, però sostindre un acompanyament terapèutic acostuma a obrir transformacions profundes i duradores en la manera de viure i relacionar-te:
+            </p>
+
+            <ul class="space-y-4 pt-1">
+              <li class="flex items-start gap-3.5">
+                <span class="w-6 h-6 rounded-full bg-crema border border-salviaVora text-salviaFosc flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                </span>
+                <span class="text-pedra font-light text-sm sm:text-[15px] leading-relaxed">
+                  <strong class="font-medium text-tinta">Claredat i comprensió:</strong> Entendre l’origen del teu malestar i donar sentit a allò que sents sense jutjar-te.
+                </span>
+              </li>
+
+              <li class="flex items-start gap-3.5">
+                <span class="w-6 h-6 rounded-full bg-crema border border-salviaVora text-salviaFosc flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                </span>
+                <span class="text-pedra font-light text-sm sm:text-[15px] leading-relaxed">
+                  <strong class="font-medium text-tinta">Regulació emocional i corporal:</strong> Aprendre a escoltar els senyals del cos i calmar l’ansietat o la sobrecarrega interna.
+                </span>
+              </li>
+
+              <li class="flex items-start gap-3.5">
+                <span class="w-6 h-6 rounded-full bg-crema border border-salviaVora text-salviaFosc flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                </span>
+                <span class="text-pedra font-light text-sm sm:text-[15px] leading-relaxed">
+                  <strong class="font-medium text-tinta">Transformar patrons relacionals:</strong> Reconèixer dinàmiques que et fan patir en els vincles i construir relacions més sanes i lliures.
+                </span>
+              </li>
+
+              <li class="flex items-start gap-3.5">
+                <span class="w-6 h-6 rounded-full bg-crema border border-salviaVora text-salviaFosc flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                </span>
+                <span class="text-pedra font-light text-sm sm:text-[15px] leading-relaxed">
+                  <strong class="font-medium text-tinta">Una mirada més amable cap a tu:</strong> Suavitzar l’autoexigència i cultivar l’autocompassió en els moments vulnerables.
+                </span>
+              </li>
+
+              <li class="flex items-start gap-3.5">
+                <span class="w-6 h-6 rounded-full bg-crema border border-salviaVora text-salviaFosc flex items-center justify-center shrink-0 mt-0.5">
+                  <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                </span>
+                <span class="text-pedra font-light text-sm sm:text-[15px] leading-relaxed">
+                  <strong class="font-medium text-tinta">Recuperar recursos i autonomia:</strong> Sentir-te més arrelat/da per posar límits i prendre decisions coherents amb qui ets.
+                </span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="pt-4 border-t border-salviaVora/70">
+            <a href="#contacte" class="inline-flex items-center gap-2 text-sm text-salviaFosc hover:text-terracota transition-colors font-medium">
+              <span>Concerta una primera sessió de presa de contacte</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. SECCIÓ EL IOGA COM A COMPLEMENT -->
+  <section id="ioga-complement" class="py-20 sm:py-28 px-6 sm:px-12 lg:px-20 bg-lli border-b border-vora">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+      
+      <div class="lg:col-span-7 space-y-5 fade-in-up">
+        <span class="text-xs uppercase tracking-[0.16em] text-salviaFosc font-medium block">
+          Eina complementària
+        </span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-medium text-tinta leading-tight">
+          El ioga com a complement
+        </h2>
+        <p class="text-pedra font-light text-base sm:text-[17px] leading-relaxed">
+          Més enllà de la psicoteràpia, ofereixo la pràctica del <strong class="font-medium text-tinta">ioga com una eina complementària</strong> al procés terapèutic per afavorir l’escolta corporal, la regulació del sistema nerviós i l’autoconeixement.
+        </p>
+        <p class="text-pedra font-light text-base sm:text-[17px] leading-relaxed">
+          Allunyat de qualsevol exigència física o recerca de postures perfectes, el ioga esdevé aquí un espai de pausa, respiració i moviment conscient. Ens ajuda a habitar el cos amb més presència, reconèixer els propis límits i integrar en el pla físic allò que anem elaborant emocionalment.
+        </p>
+        <div class="pt-2 flex flex-wrap gap-3">
+          <span class="px-4 py-2 rounded-full bg-salviaClar border border-salviaVora text-xs text-tinta">Escoltar el cos</span>
+          <span class="px-4 py-2 rounded-full bg-salviaClar border border-salviaVora text-xs text-tinta">Regulació i respiració</span>
+          <span class="px-4 py-2 rounded-full bg-salviaClar border border-salviaVora text-xs text-tinta">Autoconeixement</span>
+        </div>
+      </div>
+
+      <div class="lg:col-span-5 fade-in-up">
+        <div class="bg-crema p-8 sm:p-10 rounded-2xl border border-salviaVora shadow-sm space-y-4">
+          <div class="w-11 h-11 rounded-full bg-salviaClar text-salviaFosc flex items-center justify-center">
+            <i data-lucide="feather" class="w-5 h-5"></i>
+          </div>
+          <h3 class="font-serif text-2xl sm:text-3xl text-tinta">
+            Habitar el cos sense exigència
+          </h3>
+          <p class="text-pedra font-light text-sm sm:text-base leading-relaxed">
+            El cos guarda la memòria de les nostres experiències. Incorporar el ioga i el moviment conscient permet suavitzar tensions, calmar la ment i obrir un espai amable de connexió amb tu mateix.
+          </p>
+          <div class="pt-2">
+            <a href="#contacte" class="inline-flex items-center gap-2 text-sm text-terracota hover:text-salviaFosc transition-colors font-normal">
+              <span>Demana més informació</span>
+              <i data-lucide="arrow-right" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- NOVA SECCIÓ: TESTIMONIS (RESSENYES DE GOOGLE D'EL MELIC / CRÉIXER ANONIMITZADES AMB INICIALS) -->
+  <section id="testimonis" class="py-20 sm:py-28 px-6 sm:px-12 lg:px-20 bg-crema border-b border-vora">
+    <div class="max-w-7xl mx-auto">
+      
+      <!-- Capçalera amb valoració verificada de Google -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14 sm:mb-16 fade-in-up">
+        <div class="max-w-2xl">
+          <span class="text-xs uppercase tracking-[0.16em] text-terracota font-medium block mb-3">
+            Veus de qui ha fet camí
+          </span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-medium text-tinta leading-tight mb-4">
+            Testimonis
+          </h2>
+          <p class="text-pedra font-light text-base sm:text-[17px] leading-relaxed">
+            Algunes paraules de persones que han compartit el seu procés terapèutic amb mi (ressenyes reals a Google del projecte anterior <em>El Melic · Créixer</em>, amb les inicials preservades per respectar la seva privacitat).
+          </p>
+        </div>
+
+        <!-- Insígnia minimalista de puntuació Google -->
+        <div class="inline-flex items-center gap-3.5 px-5 py-3.5 rounded-2xl bg-lli border border-vora shrink-0 self-start lg:self-end">
+          <div class="flex items-center gap-1 text-terracota" aria-label="Valoració 5 de 5 estrelles">
+            <i data-lucide="star" class="w-4 h-4 fill-terracota text-terracota"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracota text-terracota"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracota text-terracota"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracota text-terracota"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-terracota text-terracota"></i>
+          </div>
+          <div class="text-xs text-tinta">
+            <strong class="font-medium">5,0 / 5</strong>
+            <span class="text-pedra font-light"> · Ressenyes a Google</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Graella equilibrada de 8 testimonis reals en 2 columnes -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-7 sm:gap-8">
+        
+        <!-- Testimoni 1: E. A. -->
+        <article class="bg-lli/70 border border-vora hover:border-salviaVora rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors fade-in-up">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="font-serif text-4xl text-terracota/70 leading-none select-none">«</span>
+              <div class="flex items-center gap-0.5 text-terracota">
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+              </div>
+            </div>
+            <p class="text-tinta/90 font-light text-base leading-relaxed italic">
+              Els 3 anys que he fet teràpia amb l'Anna han estat molt enriquidors. M'he sentit molt ben acompanyada a tota hora. Sens dubte repetiria. Totalment recomanable!!!
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-vora flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-full bg-salviaClar border border-salviaVora text-salviaFosc font-serif text-sm font-medium flex items-center justify-center">
+                EA
+              </span>
+              <div>
+                <span class="block text-sm font-medium text-tinta">E. A.</span>
+                <span class="block text-xs text-pedra font-light">Ressenya a Google · Teràpia</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Testimoni 2: Y. C. -->
+        <article class="bg-salviaClar/45 border border-salviaVora hover:border-salviaFosc rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors fade-in-up">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="font-serif text-4xl text-salviaFosc/70 leading-none select-none">«</span>
+              <div class="flex items-center gap-0.5 text-terracota">
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+              </div>
+            </div>
+            <p class="text-tinta/90 font-light text-base leading-relaxed italic">
+              Ho recomano 100%. Des del primer minut m'he sentit acompanyada i com a casa. M'emporto moltes coses positives de les sessions i l'acompanyament, no hi ha color entre com vaig arribar-hi i com estic avui dia. Gràcies Anna per ser la meva guia i donar-me eines que de ben segur seran molt útils per a mi de per vida.
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-salviaVora/70 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-full bg-crema border border-salviaVora text-salviaFosc font-serif text-sm font-medium flex items-center justify-center">
+                YC
+              </span>
+              <div>
+                <span class="block text-sm font-medium text-tinta">Y. C.</span>
+                <span class="block text-xs text-pedra font-light">Ressenya a Google · Teràpia</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Testimoni 3: A. P. -->
+        <article class="bg-salviaClar/45 border border-salviaVora hover:border-salviaFosc rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors fade-in-up">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="font-serif text-4xl text-salviaFosc/70 leading-none select-none">«</span>
+              <div class="flex items-center gap-0.5 text-terracota">
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+              </div>
+            </div>
+            <p class="text-tinta/90 font-light text-base leading-relaxed italic">
+              He estat tractant-me amb l'Anna gairebé un any i mig. La veritat és que ara entenc moltes característiques de la meva manera de ser i això m'ajuda a saber gestionar certs moments de la meva vida, tenint així una relació molt més sana amb mi mateixa i amb els que m'envolten. Molt contenta amb la meva evolució i tot el procés. Gràcies Anna!
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-salviaVora/70 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-full bg-crema border border-salviaVora text-salviaFosc font-serif text-sm font-medium flex items-center justify-center">
+                AP
+              </span>
+              <div>
+                <span class="block text-sm font-medium text-tinta">A. P.</span>
+                <span class="block text-xs text-pedra font-light">Ressenya a Google · Teràpia</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Testimoni 4: M. C. -->
+        <article class="bg-lli/70 border border-vora hover:border-salviaVora rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors fade-in-up">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="font-serif text-4xl text-terracota/70 leading-none select-none">«</span>
+              <div class="flex items-center gap-0.5 text-terracota">
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+              </div>
+            </div>
+            <p class="text-tinta/90 font-light text-base leading-relaxed italic">
+              L'Anna Viñas és una persona que m'està acompanyant en la meva millora personal i no puc estar més a gust. Em dona seguretat, em fa reflexionar introspectivament i això m'ajuda a prendre millors decisions. Gràcies!
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-vora flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-full bg-salviaClar border border-salviaVora text-salviaFosc font-serif text-sm font-medium flex items-center justify-center">
+                MC
+              </span>
+              <div>
+                <span class="block text-sm font-medium text-tinta">M. C.</span>
+                <span class="block text-xs text-pedra font-light">Ressenya a Google · Teràpia</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Testimoni 5: G. T. -->
+        <article class="bg-lli/70 border border-vora hover:border-salviaVora rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors fade-in-up">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="font-serif text-4xl text-terracota/70 leading-none select-none">«</span>
+              <div class="flex items-center gap-0.5 text-terracota">
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+              </div>
+            </div>
+            <p class="text-tinta/90 font-light text-base leading-relaxed italic">
+              La teràpia amb l’Anna ha estat súper enriquidora, ha canviat la meva manera de veure moltes coses i m’ha ajudat moltíssim. No hauria pogut fer aquest camí sense ella.
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-vora flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-full bg-salviaClar border border-salviaVora text-salviaFosc font-serif text-sm font-medium flex items-center justify-center">
+                GT
+              </span>
+              <div>
+                <span class="block text-sm font-medium text-tinta">G. T.</span>
+                <span class="block text-xs text-pedra font-light">Ressenya a Google · Teràpia</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Testimoni 6: J. V. -->
+        <article class="bg-salviaClar/45 border border-salviaVora hover:border-salviaFosc rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors fade-in-up">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="font-serif text-4xl text-salviaFosc/70 leading-none select-none">«</span>
+              <div class="flex items-center gap-0.5 text-terracota">
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+              </div>
+            </div>
+            <p class="text-tinta/90 font-light text-base leading-relaxed italic">
+              Un espai per expressar-te, sentir-te escoltada, on cada emoció és benvinguda, adaptat a tu i just a allò que tu necessites. Anna t'acompanya d'una manera molt propera i humana, amb silencis, mirades i justament les preguntes per aquell moment explorar el que passa pel teu cos. Aquest moment era com fer-me una abraçada molt forta a mi mateixa, i sentir-me súper acompanyada. Gràcies Anna.
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-salviaVora/70 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-full bg-crema border border-salviaVora text-salviaFosc font-serif text-sm font-medium flex items-center justify-center">
+                JV
+              </span>
+              <div>
+                <span class="block text-sm font-medium text-tinta">J. V.</span>
+                <span class="block text-xs text-pedra font-light">Ressenya a Google · Teràpia</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Testimoni 7: P. H. -->
+        <article class="bg-salviaClar/45 border border-salviaVora hover:border-salviaFosc rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors fade-in-up">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="font-serif text-4xl text-salviaFosc/70 leading-none select-none">«</span>
+              <div class="flex items-center gap-0.5 text-terracota">
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+              </div>
+            </div>
+            <p class="text-tinta/90 font-light text-base leading-relaxed italic">
+              He fet uns quants anys de teràpia amb l'Anna i només li puc agrair l'acompanyament, la guia i l'espai segur que sempre m'ha ofert. La seva professionalitat i proximitat han estat fonamentals en el meu procés de creixement personal i d'evolució. La recomano plenament a qui busqui una terapeuta amb sensibilitat i compromís.
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-salviaVora/70 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-full bg-crema border border-salviaVora text-salviaFosc font-serif text-sm font-medium flex items-center justify-center">
+                PH
+              </span>
+              <div>
+                <span class="block text-sm font-medium text-tinta">P. H.</span>
+                <span class="block text-xs text-pedra font-light">Ressenya a Google · Teràpia</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Testimoni 8: M. M. (ressenya central anterior conservada) -->
+        <article class="bg-lli/70 border border-vora hover:border-salviaVora rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors fade-in-up">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between">
+              <span class="font-serif text-4xl text-terracota/70 leading-none select-none">«</span>
+              <div class="flex items-center gap-0.5 text-terracota">
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-terracota"></i>
+              </div>
+            </div>
+            <p class="text-tinta/90 font-light text-base leading-relaxed italic">
+              Agraïda d'haver trobat l'espai on sentir-me acompanyada en moments vitals tan transcendents. Valoro molt positivament el clima de calidesa i proximitat que crea l'Anna, amb una gran professionalitat.
+            </p>
+          </div>
+
+          <div class="pt-4 border-t border-vora flex items-center justify-between">
+            <div class="flex items-center gap-3">
+              <span class="w-9 h-9 rounded-full bg-salviaClar border border-salviaVora text-salviaFosc font-serif text-sm font-medium flex items-center justify-center">
+                MM
+              </span>
+              <div>
+                <span class="block text-sm font-medium text-tinta">M. M.</span>
+                <span class="block text-xs text-pedra font-light">Ressenya a Google · Teràpia</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. SECCIÓ LA MEVA FORMACIÓ I TRAJECTÒRIA (DOS BLOCS CLARS: FORMACIÓ + EXPERIÈNCIA) -->
+  <section id="formacio" class="py-20 sm:py-28 px-6 sm:px-12 lg:px-20 max-w-7xl mx-auto">
+    
+    <!-- Capçalera de secció -->
+    <div class="max-w-3xl mb-14 sm:mb-16 fade-in-up">
+      <span class="text-xs uppercase tracking-[0.16em] text-salviaFosc font-medium block mb-3">
+        Recorregut i rigor professional
+      </span>
+      <h2 class="font-serif text-3xl sm:text-5xl font-medium text-tinta leading-tight mb-4">
+        La meva formació i experiència
+      </h2>
+      <p class="text-pedra font-light text-base sm:text-lg leading-relaxed">
+        Un camí d’estudi continu, treball personal i més d’una dècada d’experiència acompanyant processos vitals, emocionals i corporals.
+      </p>
+    </div>
+
+    <!-- Dos blocs estructurats: 1. Formació / 2. Experiència i trajectòria -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-start">
+      
+      <!-- COLUMNA 1: FORMACIÓ -->
+      <div class="lg:col-span-6 space-y-6 fade-in-up">
+        <div class="flex items-center gap-3 pb-2 border-b border-vora">
+          <div class="w-9 h-9 rounded-full bg-salviaClar text-salviaFosc flex items-center justify-center">
+            <i data-lucide="book-open" class="w-4 h-4"></i>
+          </div>
+          <h3 class="font-serif text-2xl sm:text-3xl font-medium text-tinta">
+            Formació
+          </h3>
+        </div>
+
+        <div class="divide-y divide-vora border-b border-vora">
+          
+          <div class="py-5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+            <div>
+              <h4 class="font-serif text-xl sm:text-2xl text-tinta font-medium">Teràpia Gestalt Integrativa</h4>
+              <p class="text-pedra font-light text-sm sm:text-[15px] mt-1">Formació en psicoteràpia humanista, acompanyament emocional i treball vivencial.</p>
+            </div>
+            <span class="text-[11px] uppercase tracking-wider text-salviaFosc shrink-0">Psicoteràpia</span>
+          </div>
+
+          <div class="py-5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+            <div>
+              <h4 class="font-serif text-xl sm:text-2xl text-tinta font-medium">Integració del Trauma, Teràpia del Vincle i IFS</h4>
+              <p class="text-pedra font-light text-sm sm:text-[15px] mt-1">Especialització en abordatge del trauma relacional, teoria de l’aferrament i Sistemes de Família Interna (Internal Family Systems).</p>
+            </div>
+            <span class="text-[11px] uppercase tracking-wider text-salviaFosc shrink-0">Trauma i Vincle</span>
+          </div>
+
+          <div class="py-5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+            <div>
+              <h4 class="font-serif text-xl sm:text-2xl text-tinta font-medium">Brainspotting</h4>
+              <p class="text-pedra font-light text-sm sm:text-[15px] mt-1">Formació en aquest enfocament neurobiopsicològic per al processament profund del trauma, bloquejos emocionals i experiències arrelades al cos.</p>
+            </div>
+            <span class="text-[11px] uppercase tracking-wider text-salviaFosc shrink-0">Trauma i Neurobiologia</span>
+          </div>
+
+          <div class="py-5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+            <div>
+              <h4 class="font-serif text-xl sm:text-2xl text-tinta font-medium">Mindfulness i Mirada Compassiva</h4>
+              <p class="text-pedra font-light text-sm sm:text-[15px] mt-1">Formació i pràctica en atenció plena i cultiu de la compassió aplicada a la relació terapèutica.</p>
+            </div>
+            <span class="text-[11px] uppercase tracking-wider text-salviaFosc shrink-0">Atenció Plena</span>
+          </div>
+
+          <div class="py-5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+            <div>
+              <h4 class="font-serif text-xl sm:text-2xl text-tinta font-medium">Professora de Ioga i Consciència Corporal</h4>
+              <p class="text-pedra font-light text-sm sm:text-[15px] mt-1">Formació en ioga, respiració conscient i treball corporal orientat a l’autoconeixement i la regulació.</p>
+            </div>
+            <span class="text-[11px] uppercase tracking-wider text-salviaFosc shrink-0">Cos i Moviment</span>
+          </div>
+
+          <div class="py-5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+            <div>
+              <h4 class="font-serif text-xl sm:text-2xl text-tinta font-medium">Formació com a Doula</h4>
+              <p class="text-pedra font-light text-sm sm:text-[15px] mt-1">Acompanyament emocional, físic i respectuós en els processos de maternitat, embaràs i postpart.</p>
+            </div>
+            <span class="text-[11px] uppercase tracking-wider text-terracota shrink-0">Maternitat</span>
+          </div>
+
+          <div class="py-5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-2">
+            <div>
+              <h4 class="font-serif text-xl sm:text-2xl text-tinta font-medium">Educació Viva i Activa</h4>
+              <p class="text-pedra font-light text-sm sm:text-[15px] mt-1">Formació en acompanyament respectuós als processos de desenvolupament, infància i criança conscient.</p>
+            </div>
+            <span class="text-[11px] uppercase tracking-wider text-terracota shrink-0">Criança i Desenvolupament</span>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- COLUMNA 2: EXPERIÈNCIA I TRAJECTÒRIA -->
+      <div class="lg:col-span-6 space-y-6 fade-in-up">
+        <div class="flex items-center gap-3 pb-2 border-b border-vora">
+          <div class="w-9 h-9 rounded-full bg-lli text-terracota flex items-center justify-center">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+          </div>
+          <h3 class="font-serif text-2xl sm:text-3xl font-medium text-tinta">
+            Experiència i trajectòria
+          </h3>
+        </div>
+
+        <div class="space-y-6">
+          
+          <!-- Etapa actual: La Mirada Interior -->
+          <div class="bg-salviaClar/60 border border-salviaVora rounded-2xl p-7 sm:p-8 space-y-3">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <span class="text-xs uppercase tracking-[0.14em] text-salviaFosc font-medium">Actualitat</span>
+              <span class="text-xs text-pedra">El Prat de Llobregat i en línia</span>
+            </div>
+            <h4 class="font-serif text-2xl text-tinta font-medium">
+              La Mirada Interior · Psicoteràpia Integrativa
+            </h4>
+            <p class="text-pedra font-light text-sm sm:text-[15px] leading-relaxed">
+              Espai personal d’acompanyament terapèutic individual i pràctica de ioga per a l’autoconeixement, integrant la Teràpia Gestalt, l’abordatge del trauma (Vincle, IFS i Brainspotting), el mindfulness i l’escolta corporal.
+            </p>
+          </div>
+
+          <!-- Trajectòria prèvia de 10 anys: El Melic i Créixer -->
+          <div class="bg-lli border border-vora rounded-2xl p-7 sm:p-8 space-y-3.5">
+            <div class="flex items-center justify-between gap-2 flex-wrap">
+              <span class="text-xs uppercase tracking-[0.14em] text-terracota font-medium">10 anys de trajectòria</span>
+              <span class="text-xs text-pedra">Projectes anteriors</span>
+            </div>
+            <h4 class="font-serif text-2xl text-tinta font-medium">
+              El Melic i Créixer · Acompanyament a mares i processos vitals
+            </h4>
+            <p class="text-pedra font-light text-sm sm:text-[15px] leading-relaxed">
+              Durant <strong class="font-medium text-tinta">10 anys</strong> he desenvolupat la meva tasca professional en els projectes anteriors <strong class="font-medium text-tinta">El Melic</strong> i <strong class="font-medium text-tinta">Créixer</strong>, acompanyant mares en els seus processos d’<strong class="font-medium text-tinta">embaràs i postpart</strong> des d’una presència càlida i respectuosa.
+            </p>
+            <ul class="space-y-2 pt-1 text-sm text-pedra font-light">
+              <li class="flex items-start gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-terracota mt-2 shrink-0"></span>
+                <span><strong class="font-normal text-tinta">Teràpia individual:</strong> Espai d’acompanyament emocional i sosteniment en etapes de canvi i maternitat.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-terracota mt-2 shrink-0"></span>
+                <span><strong class="font-normal text-tinta">Grups de mares:</strong> Cercles d’escolta, tribu i elaboració compartida durant el postpart i la criança.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="w-1.5 h-1.5 rounded-full bg-terracota mt-2 shrink-0"></span>
+                <span><strong class="font-normal text-tinta">Ioga per a embaràs i postpart:</strong> Treball corporal conscient per habitar les transformacions físiques i emocionals.</span>
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CITA EDITORIAL EN VERD SÀLVIA CLAR -->
+  <section class="py-20 sm:py-24 px-6 sm:px-12 bg-salviaClar border-t border-b border-salviaVora text-center fade-in-up">
+    <div class="max-w-3xl mx-auto space-y-4">
+      <blockquote class="font-serif italic text-2xl sm:text-4xl text-tinta leading-relaxed">
+        «Mirar cap endins no és fugir del món, sinó trobar el lloc des d’on habitar-lo amb més calma i autenticitat.»
+      </blockquote>
+      <cite class="not-italic block text-xs sm:text-sm text-terracota tracking-wider pt-2">
+        La Mirada Interior · Anna Viñas Salleras
+      </cite>
+    </div>
+  </section>
+
+  <!-- 8. SECCIÓ CONTACTE -->
+  <section id="contacte" class="py-20 sm:py-28 px-6 sm:px-12 lg:px-20 max-w-7xl mx-auto">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+      
+      <!-- Informació real de la consulta -->
+      <div class="lg:col-span-5 space-y-6 fade-in-up">
+        <span class="text-xs uppercase tracking-[0.16em] text-salviaFosc font-medium block">
+          Contacte
+        </span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-medium text-tinta leading-tight">
+          Comencem quan sentis que és el teu moment
+        </h2>
+        <p class="text-pedra font-light text-base leading-relaxed">
+          Si tens dubtes o sents que és el moment d’iniciar un procés terapèutic, escriu-me i concertem una primera conversa sense compromís.
+        </p>
+
+        <div class="space-y-4 pt-4 border-t border-vora text-sm">
+          <div class="flex items-start gap-3">
+            <i data-lucide="map-pin" class="w-4 h-4 text-salviaFosc mt-1 shrink-0"></i>
+            <div>
+              <strong class="block text-tinta font-medium">Consulta presencial</strong>
+              <span class="text-pedra font-light">Carrer Jaume Casanovas, 117 · El Prat de Llobregat</span>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <i data-lucide="video" class="w-4 h-4 text-salviaFosc mt-1 shrink-0"></i>
+            <div>
+              <strong class="block text-tinta font-medium">Modalitat</strong>
+              <span class="text-pedra font-light">Presencial i en línia</span>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <i data-lucide="globe" class="w-4 h-4 text-salviaFosc mt-1 shrink-0"></i>
+            <div>
+              <strong class="block text-tinta font-medium">Web</strong>
+              <span class="text-pedra font-light">lamiradainterior.cat</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Formulari de contacte suau -->
+      <div class="lg:col-span-7 fade-in-up">
+        <form id="contact-form" class="bg-lli p-8 sm:p-10 rounded-2xl border border-vora space-y-5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="nom" class="block text-xs uppercase tracking-wider text-pedra mb-1.5">El teu nom *</label>
+              <input type="text" id="nom" required placeholder="Com et dius?"
+                class="w-full px-4 py-3.5 rounded-xl bg-crema border border-vora text-tinta placeholder-pedra/50 focus:outline-none focus:border-salviaFosc text-sm transition-colors">
+            </div>
+            <div>
+              <label for="email" class="block text-xs uppercase tracking-wider text-pedra mb-1.5">Correu electrònic *</label>
+              <input type="email" id="email" required placeholder="el-teu@correu.cat"
+                class="w-full px-4 py-3.5 rounded-xl bg-crema border border-vora text-tinta placeholder-pedra/50 focus:outline-none focus:border-salviaFosc text-sm transition-colors">
+            </div>
+          </div>
+
+          <div>
+            <label for="proposta" class="block text-xs uppercase tracking-wider text-pedra mb-1.5">Motiu de la consulta</label>
+            <select id="proposta"
+              class="w-full px-4 py-3.5 rounded-xl bg-crema border border-vora text-tinta focus:outline-none focus:border-salviaFosc text-sm transition-colors">
+              <option value="terapia">Acompanyament terapèutic (Teràpia Integrativa)</option>
+              <option value="ioga">El ioga com a complement</option>
+              <option value="consulta">Tinc un dubte / Primera trobada informativa</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="missatge" class="block text-xs uppercase tracking-wider text-pedra mb-1.5">El teu missatge *</label>
+            <textarea id="missatge" rows="4" required placeholder="Explica'm breument què necessites..."
+              class="w-full px-4 py-3.5 rounded-xl bg-crema border border-vora text-tinta placeholder-pedra/50 focus:outline-none focus:border-salviaFosc text-sm transition-colors"></textarea>
+          </div>
+
+          <button type="submit" class="w-full py-4 rounded-full bg-salviaFosc text-crema font-normal text-sm hover:bg-salviaHover transition-colors cursor-pointer shadow-sm">
+            Enviar missatge
+          </button>
+
+          <!-- Missatge de confirmació -->
+          <div id="form-success" class="hidden p-4 rounded-xl bg-salviaClar border border-salviaVora text-tinta text-sm text-center">
+            Gràcies per escriure’m. He rebut el teu missatge i et respondré molt aviat. Una abraçada, Anna.
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PEU DE PÀGINA -->
+  <footer class="bg-crema border-t border-vora py-8 px-6 sm:px-12 lg:px-20 text-xs sm:text-sm text-pedra">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-2.5">
+        <svg class="w-7 h-7 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M12 34C16 46 23.5 51 32 51C40.5 51 48 46 52 34" stroke="#C47D63" stroke-width="2.4" stroke-linecap="round"/>
+          <circle cx="32" cy="31" r="5" fill="#7C8F7E"/>
+        </svg>
+        <div>
+          <strong class="font-serif text-lg text-tinta font-semibold">La Mirada Interior</strong>
+          <span class="mx-1.5">·</span>
+          <span class="text-terracota font-normal">Anna Viñas Salleras</span>
+        </div>
+      </div>
+      <div>
+        El Prat de Llobregat · © <span id="any-actual"></span> Tots els drets reservats
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+    document.getElementById('any-actual').textContent = new Date().getFullYear();
+
+    // Menú mòbil
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    // Formulari interactiu
+    const form = document.getElementById('contact-form');
+    const successMsg = document.getElementById('form-success');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      successMsg.classList.remove('hidden');
+      form.reset();
+      setTimeout(() => {
+        successMsg.classList.add('hidden');
+      }, 8000);
+    });
+
+    // Animació suau en fer scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+  </script>
 </body>
 </html>
