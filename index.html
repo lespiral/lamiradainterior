@@ -207,10 +207,12 @@
         </p>
       </div>
 
-      <!-- Graella de 6 situacions reconeixibles -->
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-7 mb-14 sm:mb-16">
+      <!-- Carrusel de 6 situacions reconeixibles (com el de testimonis: snap, botons i comptador amb JavaScript; sense JavaScript es pot desplaçar igualment) -->
+      <div class="mb-14 sm:mb-16 fade-in-up" data-carrusel>
+        <div data-pista tabindex="0" role="region" aria-roledescription="carrusel" aria-label="Situacions"
+             class="flex items-stretch gap-6 sm:gap-7 overflow-x-auto snap-x snap-mandatory pb-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-salviaFosc rounded-3xl" style="scrollbar-width:thin;scrollbar-color:#c9d3cb transparent">
         
-        <div class="bg-lli/80 border border-vora rounded-2xl p-7 sm:p-8 flex flex-col gap-3.5 hover:border-salviaVora transition-colors fade-in-up">
+        <div class="bg-lli/80 border border-vora rounded-2xl p-7 sm:p-8 flex flex-col gap-3.5 hover:border-salviaVora transition-colors snap-start shrink-0 basis-[88%] md:basis-[calc(50%-0.875rem)] lg:basis-[calc(33.333%-1.1667rem)]">
           <div class="w-9 h-9 rounded-full bg-salviaClar text-salviaFosc flex items-center justify-center shrink-0">
             <i data-lucide="cloud" class="w-4 h-4"></i>
           </div>
@@ -222,7 +224,7 @@
           </p>
         </div>
 
-        <div class="bg-lli/80 border border-vora rounded-2xl p-7 sm:p-8 flex flex-col gap-3.5 hover:border-salviaVora transition-colors fade-in-up">
+        <div class="bg-lli/80 border border-vora rounded-2xl p-7 sm:p-8 flex flex-col gap-3.5 hover:border-salviaVora transition-colors snap-start shrink-0 basis-[88%] md:basis-[calc(50%-0.875rem)] lg:basis-[calc(33.333%-1.1667rem)]">
           <div class="w-9 h-9 rounded-full bg-salviaClar text-salviaFosc flex items-center justify-center shrink-0">
             <i data-lucide="battery-low" class="w-4 h-4"></i>
           </div>
@@ -234,7 +236,7 @@
           </p>
         </div>
 
-        <div class="bg-lli/80 border border-vora rounded-2xl p-7 sm:p-8 flex flex-col gap-3.5 hover:border-salviaVora transition-colors fade-in-up">
+        <div class="bg-lli/80 border border-vora rounded-2xl p-7 sm:p-8 flex flex-col gap-3.5 hover:border-salviaVora transition-colors snap-start shrink-0 basis-[88%] md:basis-[calc(50%-0.875rem)] lg:basis-[calc(33.333%-1.1667rem)]">
           <div class="w-9 h-9 rounded-full bg-salviaClar text-salviaFosc flex items-center justify-center shrink-0">
             <i data-lucide="repeat" class="w-4 h-4"></i>
           </div>
@@ -246,7 +248,7 @@
           </p>
         </div>
 
-        <div class="bg-lli/80 border border-vora rounded-2xl p-7 sm:p-8 flex flex-col gap-3.5 hover:border-salviaVora transition-colors fade-in-up">
+        <div class="bg-lli/80 border border-vora rounded-2xl p-7 sm:p-8 flex flex-col gap-3.5 hover:border-salviaVora transition-colors snap-start shrink-0 basis-[88%] md:basis-[calc(50%-0.875rem)] lg:basis-[calc(33.333%-1.1667rem)]">
           <div class="w-9 h-9 rounded-full bg-salviaClar text-salviaFosc flex items-center justify-center shrink-0">
             <i data-lucide="compass" class="w-4 h-4"></i>
           </div>
@@ -258,7 +260,7 @@
           </p>
         </div>
 
-        <div class="bg-lli/80 border border-vora rounded-2xl p-7 sm:p-8 flex flex-col gap-3.5 hover:border-salviaVora transition-colors fade-in-up">
+        <div class="bg-lli/80 border border-vora rounded-2xl p-7 sm:p-8 flex flex-col gap-3.5 hover:border-salviaVora transition-colors snap-start shrink-0 basis-[88%] md:basis-[calc(50%-0.875rem)] lg:basis-[calc(33.333%-1.1667rem)]">
           <div class="w-9 h-9 rounded-full bg-salviaClar text-salviaFosc flex items-center justify-center shrink-0">
             <i data-lucide="heart-pulse" class="w-4 h-4"></i>
           </div>
@@ -270,7 +272,7 @@
           </p>
         </div>
 
-        <div class="bg-lli/80 border border-vora rounded-2xl p-7 sm:p-8 flex flex-col gap-3.5 hover:border-salviaVora transition-colors fade-in-up">
+        <div class="bg-lli/80 border border-vora rounded-2xl p-7 sm:p-8 flex flex-col gap-3.5 hover:border-salviaVora transition-colors snap-start shrink-0 basis-[88%] md:basis-[calc(50%-0.875rem)] lg:basis-[calc(33.333%-1.1667rem)]">
           <div class="w-9 h-9 rounded-full bg-salviaClar text-salviaFosc flex items-center justify-center shrink-0">
             <i data-lucide="sun" class="w-4 h-4"></i>
           </div>
@@ -282,6 +284,22 @@
           </p>
         </div>
 
+      </div>
+
+        <!-- Controls del carrusel (només amb JavaScript) -->
+        <div data-controls class="hidden mt-6 flex items-center justify-between gap-4">
+          <p class="text-sm text-pedra font-light" aria-live="polite" data-comptador></p>
+          <div class="flex items-center gap-3">
+            <button type="button" data-prev aria-label="Situació anterior"
+              class="w-11 h-11 rounded-full border border-salviaVora text-salviaFosc flex items-center justify-center hover:bg-salviaClar transition-colors disabled:opacity-40 disabled:pointer-events-none">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button type="button" data-next aria-label="Situació següent"
+              class="w-11 h-11 rounded-full border border-salviaVora text-salviaFosc flex items-center justify-center hover:bg-salviaClar transition-colors disabled:opacity-40 disabled:pointer-events-none">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
       </div>
 
       <!-- Invitació càlida i serena a demanar ajuda -->
@@ -1250,12 +1268,10 @@
     document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
   </script>
   <script>
-    // Carrusel de testimonis: botons, comptador i accessibilitat (sense JavaScript es pot desplaçar igualment)
-    (function () {
-      const car = document.querySelector('[data-carrusel]');
-      if (!car) return;
+    // Carrusels (situacions i testimonis): botons, comptador i accessibilitat (sense JavaScript es pot desplaçar igualment)
+    document.querySelectorAll('[data-carrusel]').forEach(function (car) {
       const pista = car.querySelector('[data-pista]');
-      const cards = Array.from(pista.querySelectorAll('[data-testimoni]'));
+      const cards = Array.from(pista.children);
       const prev = car.querySelector('[data-prev]');
       const next = car.querySelector('[data-next]');
       const comptador = car.querySelector('[data-comptador]');
@@ -1288,7 +1304,7 @@
       });
       window.addEventListener('resize', actualitza);
       actualitza();
-    })();
+    });
   </script>
 </body>
 </html>
