@@ -584,11 +584,13 @@
         </div>
       </div>
 
-      <!-- Graella de 10 testimonis en 2 columnes -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-7 sm:gap-8">
+      <!-- Carrusel de 10 testimonis (desplaçament horitzontal amb snap; botons i comptador amb JavaScript, sense JavaScript es pot desplaçar igualment) -->
+      <div class="fade-in-up" data-carrusel>
+        <div data-pista tabindex="0" role="region" aria-roledescription="carrusel" aria-label="Testimonis"
+             class="flex items-stretch gap-6 sm:gap-8 overflow-x-auto snap-x snap-mandatory pb-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-salviaFosc rounded-3xl" style="scrollbar-width:thin;scrollbar-color:#c9d3cb transparent">
         
         <!-- Testimoni 1: E. A. -->
-        <article class="bg-lli/70 border border-vora hover:border-salviaVora rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors fade-in-up">
+        <article class="bg-lli/70 border border-vora hover:border-salviaVora rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors snap-start shrink-0 basis-[88%] md:basis-[calc(50%-1rem)]" data-testimoni>
           <div class="space-y-4">
             <div class="flex items-center justify-between">
               <span class="font-serif text-4xl text-terracota/70 leading-none select-none">«</span>
@@ -619,7 +621,7 @@
         </article>
 
         <!-- Testimoni 2: Y. C. -->
-        <article class="bg-salviaClar/45 border border-salviaVora hover:border-salviaFosc rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors fade-in-up">
+        <article class="bg-salviaClar/45 border border-salviaVora hover:border-salviaFosc rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors snap-start shrink-0 basis-[88%] md:basis-[calc(50%-1rem)]" data-testimoni>
           <div class="space-y-4">
             <div class="flex items-center justify-between">
               <span class="font-serif text-4xl text-salviaFosc/70 leading-none select-none">«</span>
@@ -650,7 +652,7 @@
         </article>
 
         <!-- Testimoni 3: A. P. -->
-        <article class="bg-salviaClar/45 border border-salviaVora hover:border-salviaFosc rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors fade-in-up">
+        <article class="bg-salviaClar/45 border border-salviaVora hover:border-salviaFosc rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors snap-start shrink-0 basis-[88%] md:basis-[calc(50%-1rem)]" data-testimoni>
           <div class="space-y-4">
             <div class="flex items-center justify-between">
               <span class="font-serif text-4xl text-salviaFosc/70 leading-none select-none">«</span>
@@ -681,7 +683,7 @@
         </article>
 
         <!-- Testimoni 4: M. C. -->
-        <article class="bg-lli/70 border border-vora hover:border-salviaVora rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors fade-in-up">
+        <article class="bg-lli/70 border border-vora hover:border-salviaVora rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors snap-start shrink-0 basis-[88%] md:basis-[calc(50%-1rem)]" data-testimoni>
           <div class="space-y-4">
             <div class="flex items-center justify-between">
               <span class="font-serif text-4xl text-terracota/70 leading-none select-none">«</span>
@@ -712,7 +714,7 @@
         </article>
 
         <!-- Testimoni 5: G. T. -->
-        <article class="bg-lli/70 border border-vora hover:border-salviaVora rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors fade-in-up">
+        <article class="bg-lli/70 border border-vora hover:border-salviaVora rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors snap-start shrink-0 basis-[88%] md:basis-[calc(50%-1rem)]" data-testimoni>
           <div class="space-y-4">
             <div class="flex items-center justify-between">
               <span class="font-serif text-4xl text-terracota/70 leading-none select-none">«</span>
@@ -743,7 +745,7 @@
         </article>
 
         <!-- Testimoni 6: J. V. -->
-        <article class="bg-salviaClar/45 border border-salviaVora hover:border-salviaFosc rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors fade-in-up">
+        <article class="bg-salviaClar/45 border border-salviaVora hover:border-salviaFosc rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors snap-start shrink-0 basis-[88%] md:basis-[calc(50%-1rem)]" data-testimoni>
           <div class="space-y-4">
             <div class="flex items-center justify-between">
               <span class="font-serif text-4xl text-salviaFosc/70 leading-none select-none">«</span>
@@ -774,7 +776,7 @@
         </article>
 
         <!-- Testimoni 7: P. H. -->
-        <article class="bg-salviaClar/45 border border-salviaVora hover:border-salviaFosc rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors fade-in-up">
+        <article class="bg-salviaClar/45 border border-salviaVora hover:border-salviaFosc rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors snap-start shrink-0 basis-[88%] md:basis-[calc(50%-1rem)]" data-testimoni>
           <div class="space-y-4">
             <div class="flex items-center justify-between">
               <span class="font-serif text-4xl text-salviaFosc/70 leading-none select-none">«</span>
@@ -805,7 +807,7 @@
         </article>
 
         <!-- Testimoni 8: M. M. (ressenya central anterior conservada) -->
-        <article class="bg-lli/70 border border-vora hover:border-salviaVora rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors fade-in-up">
+        <article class="bg-lli/70 border border-vora hover:border-salviaVora rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors snap-start shrink-0 basis-[88%] md:basis-[calc(50%-1rem)]" data-testimoni>
           <div class="space-y-4">
             <div class="flex items-center justify-between">
               <span class="font-serif text-4xl text-terracota/70 leading-none select-none">«</span>
@@ -836,7 +838,7 @@
         </article>
 
         <!-- Testimoni 9: M. G. -->
-        <article class="bg-lli/70 border border-vora hover:border-salviaVora rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors fade-in-up">
+        <article class="bg-lli/70 border border-vora hover:border-salviaVora rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors snap-start shrink-0 basis-[88%] md:basis-[calc(50%-1rem)]" data-testimoni>
           <div class="space-y-4">
             <div class="flex items-center justify-between">
               <span class="font-serif text-4xl text-terracota/70 leading-none select-none">«</span>
@@ -867,7 +869,7 @@
         </article>
 
         <!-- Testimoni 10: M. M. -->
-        <article class="bg-salviaClar/45 border border-salviaVora hover:border-salviaFosc rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors fade-in-up">
+        <article class="bg-salviaClar/45 border border-salviaVora hover:border-salviaFosc rounded-3xl p-8 sm:p-9 flex flex-col justify-between space-y-6 transition-colors snap-start shrink-0 basis-[88%] md:basis-[calc(50%-1rem)]" data-testimoni>
           <div class="space-y-4">
             <div class="flex items-center justify-between">
               <span class="font-serif text-4xl text-terracota/70 leading-none select-none">«</span>
@@ -897,6 +899,22 @@
           </div>
         </article>
 
+        </div>
+
+        <!-- Controls del carrusel (només amb JavaScript) -->
+        <div data-controls class="hidden mt-6 flex items-center justify-between gap-4">
+          <p class="text-sm text-pedra font-light" aria-live="polite" data-comptador></p>
+          <div class="flex items-center gap-3">
+            <button type="button" data-prev aria-label="Testimoni anterior"
+              class="w-11 h-11 rounded-full border border-salviaVora text-salviaFosc flex items-center justify-center hover:bg-salviaClar transition-colors disabled:opacity-40 disabled:pointer-events-none">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button type="button" data-next aria-label="Testimoni següent"
+              class="w-11 h-11 rounded-full border border-salviaVora text-salviaFosc flex items-center justify-center hover:bg-salviaClar transition-colors disabled:opacity-40 disabled:pointer-events-none">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -1218,6 +1236,47 @@
     }, { threshold: 0.1 });
 
     document.querySelectorAll('.fade-in-up').forEach(el => observer.observe(el));
+  </script>
+  <script>
+    // Carrusel de testimonis: botons, comptador i accessibilitat (sense JavaScript es pot desplaçar igualment)
+    (function () {
+      const car = document.querySelector('[data-carrusel]');
+      if (!car) return;
+      const pista = car.querySelector('[data-pista]');
+      const cards = Array.from(pista.querySelectorAll('[data-testimoni]'));
+      const prev = car.querySelector('[data-prev]');
+      const next = car.querySelector('[data-next]');
+      const comptador = car.querySelector('[data-comptador]');
+      const controls = car.querySelector('[data-controls]');
+      const reduit = window.matchMedia('(prefers-reduced-motion: reduce)');
+      controls.classList.remove('hidden');
+      pista.style.scrollbarWidth = 'none';
+      function pas() {
+        return cards.length > 1 ? cards[1].offsetLeft - cards[0].offsetLeft : pista.clientWidth;
+      }
+      function visibles() {
+        return Math.max(1, Math.round(pista.clientWidth / pas()));
+      }
+      function actualitza() {
+        const primer = Math.min(cards.length - 1, Math.round(pista.scrollLeft / pas()));
+        const final = Math.min(cards.length, primer + visibles());
+        comptador.textContent = (final > primer + 1 ? (primer + 1) + '–' + final : (primer + 1)) + ' de ' + cards.length;
+        prev.disabled = pista.scrollLeft <= 2;
+        next.disabled = pista.scrollLeft + pista.clientWidth >= pista.scrollWidth - 2;
+      }
+      function mou(dir) {
+        pista.scrollBy({ left: dir * pas() * visibles(), behavior: reduit.matches ? 'auto' : 'smooth' });
+      }
+      prev.addEventListener('click', () => mou(-1));
+      next.addEventListener('click', () => mou(1));
+      pista.addEventListener('scroll', () => window.requestAnimationFrame(actualitza), { passive: true });
+      pista.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') { e.preventDefault(); mou(1); }
+        if (e.key === 'ArrowLeft') { e.preventDefault(); mou(-1); }
+      });
+      window.addEventListener('resize', actualitza);
+      actualitza();
+    })();
   </script>
 </body>
 </html>
