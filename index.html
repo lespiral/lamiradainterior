@@ -137,7 +137,7 @@
 
   <!-- 2. PORTADA PARTIDA (SPLIT HERO) -->
   <section id="inici" class="bg-lli border-b border-vora">
-    <div class="grid grid-cols-1 lg:grid-cols-2 min-h-[84vh]">
+    <div class="grid grid-cols-1 lg:grid-cols-2 lg:min-h-[68vh]">
       
       <!-- Esquerra: Text de benvinguda -->
       <div class="flex flex-col justify-center px-6 sm:px-12 lg:pl-20 lg:pr-14 py-16 sm:py-24 order-2 lg:order-1 fade-in-up visible">
@@ -167,13 +167,19 @@
       </div>
 
       <!-- Dreta: Fotografia de la consulta càlida sense marcs ni difuminat inferior -->
-      <div class="relative min-h-[420px] sm:min-h-[500px] lg:min-h-full order-1 lg:order-2 overflow-hidden bg-salviaSuau">
+      <div class="relative min-h-[300px] sm:min-h-[380px] lg:min-h-full order-1 lg:order-2 overflow-hidden bg-salviaSuau">
         <img 
           src="portada-anells-arbre.jpg" 
           alt="Secció d'un tronc d'arbre amb els anells de creixement, en tons verds i terrosos"
           
-          class="w-full h-full object-cover object-center block"
+          class="absolute inset-0 w-full h-full object-cover object-center block"
         >
+        <!-- Frase sobre la foto (Per confirmar amb l'Anna) -->
+        <div class="absolute inset-x-0 bottom-0 px-6 sm:px-10 pt-24 pb-7 sm:pb-9 bg-gradient-to-t from-tinta/85 via-tinta/55 to-transparent">
+          <p class="font-serif text-2xl sm:text-[32px] font-medium leading-snug text-crema max-w-md">
+            Cada anell guarda un temps de la teva història.
+          </p>
+        </div>
       </div>
 
     </div>
