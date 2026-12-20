@@ -5,6 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>La Mirada Interior · Anna Viñas Salleras | Psicoteràpia Integrativa i Ioga</title>
   <meta name="description" content="Espai de psicoteràpia integrativa, trauma, vincle, IFS, Brainspotting, mindfulness i ioga per a l'autoconeixement amb Anna Viñas Salleras al Prat de Llobregat i en línia.">
+  <link rel="canonical" href="https://lamiradainterior.cat/">
+  <link rel="alternate" hreflang="ca" href="https://lamiradainterior.cat/">
+  <link rel="alternate" hreflang="es" href="https://lamiradainterior.cat/es/">
+  <link rel="alternate" hreflang="x-default" href="https://lamiradainterior.cat/">
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -99,8 +103,9 @@
         </div>
       </a>
 
+      <div class="flex items-center gap-2 sm:gap-5">
       <!-- Menú Escriptori -->
-      <nav class="hidden lg:flex items-center space-x-6 text-sm font-normal text-tinta">
+      <nav class="hidden xl:flex items-center space-x-6 text-sm font-normal text-tinta">
         <a href="#et-sents-aixi" class="hover:text-salviaFosc transition-colors">Et sents així?</a>
         <a href="#com-tacompanyo" class="hover:text-salviaFosc transition-colors">Com t'acompanyo</a>
         <a href="#que-esperar" class="hover:text-salviaFosc transition-colors">Què esperar</a>
@@ -111,14 +116,21 @@
         </a>
       </nav>
 
+      <!-- Selector d'idioma (CA / ES) -->
+      <div role="group" aria-label="Idioma" class="flex items-center rounded-full border border-vora bg-crema p-0.5 text-[12px] font-medium tracking-wider">
+        <a href="./" lang="ca" hreflang="ca" aria-current="true" aria-label="CA, Català" class="px-2.5 py-1 rounded-full bg-salviaHover text-crema">CA</a>
+        <a href="es/" lang="es" hreflang="es" aria-label="ES, Castellano" class="px-2.5 py-1 rounded-full text-tinta hover:text-salviaFosc transition-colors">ES</a>
+      </div>
+
       <!-- Botó Menú Mòbil -->
-      <button id="menu-btn" aria-label="Obrir menú" class="lg:hidden p-2.5 rounded-xl text-tinta hover:bg-lli transition-colors">
+      <button id="menu-btn" aria-label="Obrir menú" class="xl:hidden p-2.5 rounded-xl text-tinta hover:bg-lli transition-colors">
         <i data-lucide="menu" class="w-6 h-6"></i>
       </button>
+      </div>
     </div>
 
     <!-- Desplegable Mòbil -->
-    <div id="mobile-menu" class="hidden lg:hidden bg-crema border-b border-vora px-6 py-6 space-y-4">
+    <div id="mobile-menu" class="hidden xl:hidden bg-crema border-b border-vora px-6 py-6 space-y-4">
       <a href="#et-sents-aixi" class="block font-serif text-2xl text-tinta hover:text-salviaFosc mobile-link">Et sents així?</a>
       <a href="#com-tacompanyo" class="block font-serif text-2xl text-tinta hover:text-salviaFosc mobile-link">Com t'acompanyo</a>
       <a href="#que-esperar" class="block font-serif text-2xl text-tinta hover:text-salviaFosc mobile-link">Què esperar</a>
