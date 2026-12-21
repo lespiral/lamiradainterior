@@ -1167,6 +1167,22 @@
           </div>
 
           <div class="flex items-start gap-3">
+            <i data-lucide="phone" class="w-4 h-4 text-salviaFosc mt-1 shrink-0"></i>
+            <div>
+              <strong class="block text-tinta font-medium">Telèfon i WhatsApp</strong>
+              <a href="tel:+34654329858" class="underline underline-offset-2 text-salviaHover hover:text-tinta">654 329 858</a> <span aria-hidden="true" class="text-pedra">·</span> <a href="https://wa.me/34654329858" class="underline underline-offset-2 text-salviaHover hover:text-tinta">Obrir WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
+            <i data-lucide="mail" class="w-4 h-4 text-salviaFosc mt-1 shrink-0"></i>
+            <div>
+              <strong class="block text-tinta font-medium">Correu</strong>
+              <a href="mailto:avinassalleras@gmail.com" class="underline underline-offset-2 text-salviaHover hover:text-tinta break-all">avinassalleras@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-3">
             <i data-lucide="globe" class="w-4 h-4 text-salviaFosc mt-1 shrink-0"></i>
             <div>
               <strong class="block text-tinta font-medium">Web</strong>
@@ -1174,20 +1190,63 @@
             </div>
           </div>
         </div>
+        <p class="text-sm text-pedra">Aquesta web s’adreça només a persones adultes.</p>
       </div>
 
       <!-- Formulari de contacte suau -->
       <div class="lg:col-span-7 fade-in-up">
-        <div class="bg-lli p-8 sm:p-10 rounded-2xl border border-vora space-y-3">
-          <h3 class="font-serif text-2xl sm:text-3xl font-medium text-tinta">El formulari encara no està actiu</h3>
-          <p class="text-pedra font-light text-base leading-relaxed">Si ja m’havies escrit des d’aquí, el teu missatge no m’ha arribat, i em sap greu. Ho estic arreglant.</p>
-          <div class="pt-3 space-y-3">
-            <a href="https://wa.me/34654329858" class="flex items-center justify-center gap-2.5 min-h-[44px] px-6 py-3.5 rounded-full bg-salviaHover text-crema text-sm font-normal hover:bg-tinta transition-colors shadow-sm"><i data-lucide="message-circle" class="w-4 h-4" aria-hidden="true"></i><span>WhatsApp: 654 329 858</span></a>
-            <a href="tel:+34654329858" class="flex items-center justify-center gap-2.5 min-h-[44px] px-6 py-3.5 rounded-full border border-salviaHover text-salviaHover text-sm font-normal hover:bg-salviaHover hover:text-crema transition-colors"><i data-lucide="phone" class="w-4 h-4" aria-hidden="true"></i><span>Truca’m al 654 329 858</span></a>
-            <a href="mailto:avinassalleras@gmail.com" class="flex items-center justify-center gap-2.5 min-h-[44px] px-6 py-3.5 rounded-full border border-salviaHover text-salviaHover text-sm font-normal hover:bg-salviaHover hover:text-crema transition-colors"><i data-lucide="mail" class="w-4 h-4 shrink-0" aria-hidden="true"></i><span class="break-all">avinassalleras@gmail.com</span></a>
+        <noscript><p class="bg-lli p-8 sm:p-10 rounded-2xl border border-vora text-pedra text-base">Per fer servir el formulari cal tenir el JavaScript activat. Em pots escriure a avinassalleras@gmail.com o trucar al 654 329 858.</p></noscript>
+        <form id="contact-form" novalidate class="hidden bg-lli p-8 sm:p-10 rounded-2xl border border-vora space-y-5">
+          <div>
+            <h3 class="font-serif text-2xl sm:text-3xl font-medium text-tinta mb-1">Escriu-me</h3>
+            <p class="text-pedra font-light text-base">Deixa’m el teu missatge i et respondré per correu.</p>
           </div>
-          <p class="pt-3 text-sm text-pedra">Aquesta web s’adreça només a persones adultes.</p>
-        </div>
+          <input type="hidden" name="web" value="lamiradainterior.cat">
+          <input type="hidden" name="lang" value="ca">
+          <input type="hidden" name="pagina" value="/">
+          <input type="hidden" name="t" value="0">
+          <div class="absolute -left-[9999px]" aria-hidden="true">
+            <input type="text" name="empresa" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="nom" class="block text-xs uppercase tracking-wider text-pedra mb-1.5">Nom</label>
+              <input type="text" id="nom" name="nom" autocomplete="name" required aria-describedby="nom-error" class="w-full px-4 py-3.5 rounded-xl bg-crema border border-vora text-tinta text-base focus:outline-none focus:border-salviaFosc focus:ring-2 focus:ring-salviaFosc transition-colors">
+              <p id="nom-error" class="hidden mt-1.5 text-sm text-tinta font-medium">Escriu el teu nom.</p>
+            </div>
+            <div>
+              <label for="email" class="block text-xs uppercase tracking-wider text-pedra mb-1.5">Correu electrònic</label>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-error" class="w-full px-4 py-3.5 rounded-xl bg-crema border border-vora text-tinta text-base focus:outline-none focus:border-salviaFosc focus:ring-2 focus:ring-salviaFosc transition-colors">
+              <p id="email-error" class="hidden mt-1.5 text-sm text-tinta font-medium">Escriu un correu vàlid, com nom@exemple.cat.</p>
+            </div>
+          </div>
+          <div>
+              <label for="telefon" class="block text-xs uppercase tracking-wider text-pedra mb-1.5">Telèfon</label>
+              <input type="tel" id="telefon" name="telefon" autocomplete="tel" required aria-describedby="telefon-ajuda telefon-error" class="w-full px-4 py-3.5 rounded-xl bg-crema border border-vora text-tinta text-base focus:outline-none focus:border-salviaFosc focus:ring-2 focus:ring-salviaFosc transition-colors">
+              <p id="telefon-ajuda" class="mt-1.5 text-sm text-pedra">Per si cal trucar-te o escriure't per WhatsApp per respondre't.</p>
+              <p id="telefon-error" class="hidden mt-1.5 text-sm text-tinta font-medium">Escriu un telèfon vàlid, d’almenys 9 xifres.</p>
+            </div>
+          <div>
+              <label for="missatge" class="block text-xs uppercase tracking-wider text-pedra mb-1.5">Missatge</label>
+              <textarea id="missatge" name="missatge" rows="4" required aria-describedby="missatge-error" class="w-full px-4 py-3.5 rounded-xl bg-crema border border-vora text-tinta text-base focus:outline-none focus:border-salviaFosc focus:ring-2 focus:ring-salviaFosc transition-colors"></textarea>
+              <p id="missatge-error" class="hidden mt-1.5 text-sm text-tinta font-medium">Escriu el missatge.</p>
+            </div>
+          <div>
+            <label class="flex items-start gap-3 text-sm text-pedra">
+              <input type="checkbox" id="privacitat" name="privacitat" value="1" required aria-describedby="privacitat-error" class="mt-0.5 w-5 h-5 shrink-0 accent-salviaHover">
+              <span>He llegit i accepto la política de privacitat.</span>
+            </label>
+            <p id="privacitat-error" class="hidden mt-1.5 text-sm text-tinta font-medium">Marca la casella de privacitat per poder enviar.</p>
+          </div>
+          <label class="flex items-start gap-3 text-sm text-pedra">
+            <input type="checkbox" name="novetats" value="1" class="mt-0.5 w-5 h-5 shrink-0 accent-salviaHover">
+            <span>Vull rebre per correu informació de cursos i activitats de La Mirada Interior. Pot incloure descomptes, accés preferent a cursos i recursos gratuïts. Em puc donar de baixa quan vulgui.</span>
+          </label>
+          <p id="form-status" role="status" aria-live="polite" class="text-sm text-tinta font-medium empty:hidden"></p>
+          <button type="submit" class="w-full min-h-[44px] py-4 rounded-full bg-salviaHover text-crema font-normal text-sm hover:bg-tinta transition-colors cursor-pointer shadow-sm disabled:opacity-60">Envia el missatge</button>
+          <p class="text-sm text-pedra">Faig servir les teves dades per respondre't per correu i, si cal, per telèfon o WhatsApp. Més informació i els teus drets a la <a href="privacitat/" class="underline underline-offset-2 text-salviaHover hover:text-tinta">Política de privacitat</a>.</p>
+        </form>
+        <div id="form-success" tabindex="-1" class="hidden bg-lli p-8 sm:p-10 rounded-2xl border border-vora text-tinta text-base leading-relaxed"></div>
       </div>
 
     </div>
@@ -1211,6 +1270,10 @@
         El Prat de Llobregat i Vic · © <span id="any-actual"></span> Tots els drets reservats
       </div>
     </div>
+  <div class="max-w-7xl mx-auto mt-4 flex flex-wrap justify-center sm:justify-end gap-x-5 gap-y-2">
+      <a href="avis-legal/" class="underline underline-offset-2 text-salviaHover hover:text-tinta">Avís legal</a>
+      <a href="privacitat/" class="underline underline-offset-2 text-salviaHover hover:text-tinta">Política de privacitat</a>
+    </div>
   </footer>
 
   <script>
@@ -1226,6 +1289,68 @@
     document.querySelectorAll('.mobile-link').forEach(link => {
       link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
     });
+
+    // Formulari de contacte: només es dona per enviat si el servei respon {ok:true}
+    (function () {
+      const SERVEI = "https://script.google.com/macros/s/AKfycbxgur7xJoMUv-9Jwinsni7uSuyHP4H1lC4OxiOut9XwwBOqQ4YNQrHbRWMqbeY-ZMGM/exec";
+      const TXT = {"sending": "Enviant…", "ok": "Gràcies per escriure’m. He rebut el teu missatge i et respondré molt aviat. T’he enviat un correu de confirmació a {correu}. Si no el veus, mira la carpeta de correu brossa. Una abraçada, Anna.", "dades": "Revisa els camps marcats.", "privacitat": "Marca la casella de privacitat per poder enviar.", "limit": "He rebut massa enviaments seguits. Torna-ho a provar d’aquí a una estona o truca’m al 654 329 858.", "fail": "Ara mateix no s’ha pogut enviar el missatge. El teu text continua aquí. Truca’m al 654 329 858 o escriu-me a avinassalleras@gmail.com."};
+      const carregada = Date.now();
+      const form = document.getElementById('contact-form');
+      const ok = document.getElementById('form-success');
+      const estat = document.getElementById('form-status');
+      const boto = form.querySelector('button[type="submit"]');
+      const textBoto = boto.textContent;
+      const camps = ['nom', 'email', 'telefon', 'missatge', 'privacitat'].map(id => document.getElementById(id));
+      form.classList.remove('hidden');
+
+      function marca(camp, malament) {
+        camp.setAttribute('aria-invalid', malament ? 'true' : 'false');
+        document.getElementById(camp.id + '-error').classList.toggle('hidden', !malament);
+      }
+      function invalid(camp) {
+        if (camp.type === 'checkbox') return !camp.checked;
+        const valor = camp.value.trim();
+        if (!valor) return true;
+        if (camp.type === 'tel') return valor.replace(/\D/g, '').length < 9;
+        return camp.type === 'email' && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(valor);
+      }
+      function error(codi) {
+        if (codi === 'dades' || codi === 'privacitat' || codi === 'limit') return TXT[codi];
+        return TXT.fail;
+      }
+      camps.forEach(c => c.addEventListener(c.type === 'checkbox' ? 'change' : 'input', () => { if (!invalid(c)) marca(c, false); }));
+
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        if (boto.disabled) return;
+        estat.textContent = '';
+        camps.forEach(c => marca(c, invalid(c)));
+        const primer = camps.find(invalid);
+        if (primer) { estat.textContent = TXT.dades; primer.focus(); return; }
+        boto.disabled = true;
+        boto.textContent = TXT.sending;
+        try {
+          const falta = 3000 - (Date.now() - carregada);
+          if (falta > 0) await new Promise(r => setTimeout(r, falta));
+          form.elements.t.value = Math.floor((Date.now() - carregada) / 1000);
+          const aturada = new AbortController();
+          const rellotge = setTimeout(() => aturada.abort(), 20000);
+          const resposta = await fetch(SERVEI, { method: 'POST', body: new URLSearchParams(new FormData(form)), signal: aturada.signal });
+          const dades = await resposta.json();
+          clearTimeout(rellotge);
+          if (dades.ok !== true) { estat.textContent = error(dades.error); return; }
+          ok.textContent = TXT.ok.replace('{correu}', document.getElementById('email').value.trim());
+          form.classList.add('hidden');
+          ok.classList.remove('hidden');
+          ok.focus();
+        } catch (err) {
+          estat.textContent = error('servidor');
+        } finally {
+          boto.disabled = false;
+          boto.textContent = textBoto;
+        }
+      });
+    })();
 
     // Animació suau en fer scroll
     const observer = new IntersectionObserver((entries) => {
