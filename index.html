@@ -1178,45 +1178,16 @@
 
       <!-- Formulari de contacte suau -->
       <div class="lg:col-span-7 fade-in-up">
-        <form id="contact-form" class="bg-lli p-8 sm:p-10 rounded-2xl border border-vora space-y-5">
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-            <div>
-              <label for="nom" class="block text-xs uppercase tracking-wider text-pedra mb-1.5">El teu nom *</label>
-              <input type="text" id="nom" required placeholder="Com et dius?"
-                class="w-full px-4 py-3.5 rounded-xl bg-crema border border-vora text-tinta placeholder-pedra/50 focus:outline-none focus:border-salviaFosc text-sm transition-colors">
-            </div>
-            <div>
-              <label for="email" class="block text-xs uppercase tracking-wider text-pedra mb-1.5">Correu electrònic *</label>
-              <input type="email" id="email" required placeholder="el-teu@correu.cat"
-                class="w-full px-4 py-3.5 rounded-xl bg-crema border border-vora text-tinta placeholder-pedra/50 focus:outline-none focus:border-salviaFosc text-sm transition-colors">
-            </div>
+        <div class="bg-lli p-8 sm:p-10 rounded-2xl border border-vora space-y-3">
+          <h3 class="font-serif text-2xl sm:text-3xl font-medium text-tinta">El formulari encara no està actiu</h3>
+          <p class="text-pedra font-light text-base leading-relaxed">Si ja m’havies escrit des d’aquí, el teu missatge no m’ha arribat, i em sap greu. Ho estic arreglant.</p>
+          <div class="pt-3 space-y-3">
+            <a href="https://wa.me/34654329858" class="flex items-center justify-center gap-2.5 min-h-[44px] px-6 py-3.5 rounded-full bg-salviaHover text-crema text-sm font-normal hover:bg-tinta transition-colors shadow-sm"><i data-lucide="message-circle" class="w-4 h-4" aria-hidden="true"></i><span>WhatsApp: 654 329 858</span></a>
+            <a href="tel:+34654329858" class="flex items-center justify-center gap-2.5 min-h-[44px] px-6 py-3.5 rounded-full border border-salviaHover text-salviaHover text-sm font-normal hover:bg-salviaHover hover:text-crema transition-colors"><i data-lucide="phone" class="w-4 h-4" aria-hidden="true"></i><span>Truca’m al 654 329 858</span></a>
+            <a href="mailto:avinassalleras@gmail.com" class="flex items-center justify-center gap-2.5 min-h-[44px] px-6 py-3.5 rounded-full border border-salviaHover text-salviaHover text-sm font-normal hover:bg-salviaHover hover:text-crema transition-colors"><i data-lucide="mail" class="w-4 h-4 shrink-0" aria-hidden="true"></i><span class="break-all">avinassalleras@gmail.com</span></a>
           </div>
-
-          <div>
-            <label for="proposta" class="block text-xs uppercase tracking-wider text-pedra mb-1.5">Motiu de la consulta</label>
-            <select id="proposta"
-              class="w-full px-4 py-3.5 rounded-xl bg-crema border border-vora text-tinta focus:outline-none focus:border-salviaFosc text-sm transition-colors">
-              <option value="terapia">Acompanyament terapèutic (Teràpia Integrativa)</option>
-              <option value="ioga">El ioga com a complement</option>
-              <option value="consulta">Tinc un dubte / Primera trobada informativa</option>
-            </select>
-          </div>
-
-          <div>
-            <label for="missatge" class="block text-xs uppercase tracking-wider text-pedra mb-1.5">El teu missatge *</label>
-            <textarea id="missatge" rows="4" required placeholder="Explica'm breument què necessites..."
-              class="w-full px-4 py-3.5 rounded-xl bg-crema border border-vora text-tinta placeholder-pedra/50 focus:outline-none focus:border-salviaFosc text-sm transition-colors"></textarea>
-          </div>
-
-          <button type="submit" class="w-full py-4 rounded-full bg-salviaFosc text-crema font-normal text-sm hover:bg-salviaHover transition-colors cursor-pointer shadow-sm">
-            Enviar missatge
-          </button>
-
-          <!-- Missatge de confirmació -->
-          <div id="form-success" class="hidden p-4 rounded-xl bg-salviaClar border border-salviaVora text-tinta text-sm text-center">
-            Gràcies per escriure’m. He rebut el teu missatge i et respondré molt aviat. Una abraçada, Anna.
-          </div>
-        </form>
+          <p class="pt-3 text-sm text-pedra">Aquesta web s’adreça només a persones adultes.</p>
+        </div>
       </div>
 
     </div>
@@ -1254,18 +1225,6 @@
     });
     document.querySelectorAll('.mobile-link').forEach(link => {
       link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
-    });
-
-    // Formulari interactiu
-    const form = document.getElementById('contact-form');
-    const successMsg = document.getElementById('form-success');
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-      successMsg.classList.remove('hidden');
-      form.reset();
-      setTimeout(() => {
-        successMsg.classList.add('hidden');
-      }, 8000);
     });
 
     // Animació suau en fer scroll
