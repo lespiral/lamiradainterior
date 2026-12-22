@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://lamiradainterior.cat/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://lamiradainterior.cat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lamiradainterior.cat/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lamiradainterior.cat/"/>
+  </url>
+  <url>
+    <loc>https://lamiradainterior.cat/es/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://lamiradainterior.cat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lamiradainterior.cat/es/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lamiradainterior.cat/"/>
+  </url>
+  <url>
+    <loc>https://lamiradainterior.cat/avis-legal/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://lamiradainterior.cat/avis-legal/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lamiradainterior.cat/es/aviso-legal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lamiradainterior.cat/avis-legal/"/>
+  </url>
+  <url>
+    <loc>https://lamiradainterior.cat/es/aviso-legal/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://lamiradainterior.cat/avis-legal/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lamiradainterior.cat/es/aviso-legal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lamiradainterior.cat/avis-legal/"/>
+  </url>
+  <url>
+    <loc>https://lamiradainterior.cat/privacitat/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://lamiradainterior.cat/privacitat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lamiradainterior.cat/es/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lamiradainterior.cat/privacitat/"/>
+  </url>
+  <url>
+    <loc>https://lamiradainterior.cat/es/privacidad/</loc>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://lamiradainterior.cat/privacitat/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://lamiradainterior.cat/es/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://lamiradainterior.cat/privacitat/"/>
+  </url>
+</urlset>
